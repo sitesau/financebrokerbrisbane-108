@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1009,
+  "structure": "umbrella",
+  "slug": "financebrokerbrisbane-108",
+  "project": "home-loan-brokers-brisbane-signs-you-need-ec70b094c9c18a5051106",
+  "parent_t1_ref": "financebrokerbrisbane-153",
+  "node_role": "feeder",
+  "money_target": "financebrokerbrisbane.com.au",
+  "primary_kw": "home loan brokers brisbane signs you need",
+  "intended_url": "https://sites-e470-2.web.app/home-loan-brokers-brisbane-signs-you-need-ec70b094c9c18a5051106/",
+  "tier": "T2",
+  "writeback_nonce": "0ef5cc1ee78a570d",
+  "links": [
+    {
+      "target_url": "http://home-loan-brokers-brisbane-how-to-choose-0b530550248860097bf379.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "a guide to home loan brokers brisbane how to choose",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
